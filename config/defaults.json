@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "taskbar_color": "#C026D3",
+  "theme": "dark",
+  "wallpaper": "",
+  "startup_sound": "",
+  "ollama_model": "mistral",
+  "controller_profile": "xbox",
+  "ps2_bg_tint": 0.72,
+  "auto_lock": true,
+  "lock_timeout_minutes": 10,
+  "bluetooth": true,
+  "auto_update": true,
+  "taskbar_position": "bottom",
+  "taskbar_height": 48,
+  "animations": true,
+  "first_boot": true
+}
